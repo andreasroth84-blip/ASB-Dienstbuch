@@ -1,0 +1,17 @@
+{
+  "id": "./index.html",
+  "name": "ASB – Mein Dienstbuch",
+  "short_name": "Dienstbuch",
+  "description": "Persönliche Zeiterfassung und ehrenamtliche Dienstplanung",
+  "lang": "de-AT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#b8102e",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
