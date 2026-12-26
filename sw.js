@@ -1,4 +1,4 @@
-const CACHE='asb-dienstbuch-shell-v023';
+const CACHE='asb-dienstbuch-shell-v024';
 const STATIC=['./index.html','./cloud.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./maskable-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(STATIC)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('asb-dienstbuch-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
